@@ -1,0 +1,4 @@
+# Chỉ cần khi chạy notebook BERT (Google Colab đã có sẵn torch; cần cài thêm nếu chạy nơi khác)
+torch
+transformers
+accelerate

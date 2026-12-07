@@ -1,0 +1,62 @@
+{
+ "e2e": {
+  "NB": {
+   "e2e_batch_ms": 0.028617181701031624,
+   "e2e_single_ms": 0.4395803750000038
+  },
+  "SVM": {
+   "e2e_batch_ms": 0.027789854381443314,
+   "e2e_single_ms": 0.40055214999999755
+  }
+ },
+ "overlap": [
+  {
+   "prefix": "Would you like to see my ",
+   "in_NB": true,
+   "in_SVM": true
+  },
+  {
+   "prefix": "Burger King - Wanna play",
+   "in_NB": true,
+   "in_SVM": true
+  },
+  {
+   "prefix": "RCT' THNQ Adrian",
+   "in_NB": true,
+   "in_SVM": false
+  },
+  {
+   "prefix": "Latest News! Police stati",
+   "in_NB": true,
+   "in_SVM": true
+  },
+  {
+   "prefix": "Please protect yourself f",
+   "in_NB": false,
+   "in_SVM": false
+  },
+  {
+   "prefix": "Babe: U want me dont u ba",
+   "in_NB": true,
+   "in_SVM": true
+  }
+ ],
+ "agg": {
+  "acc": [
+   0.9926975945017182,
+   0.0007440080788526079
+  ],
+  "prec": [
+   0.9893990294886151,
+   6.4652885687486e-05
+  ],
+  "rec": [
+   0.9523809523809524,
+   0.005891329277445103
+  ],
+  "f1": [
+   0.9705310880829016,
+   0.003084935052340952
+  ]
+ }
+}

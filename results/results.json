@@ -1,0 +1,246 @@
+{
+ "survey": {
+  "sms": {
+   "n": 5574,
+   "ham": 4827,
+   "spam": 747,
+   "dup": 403,
+   "dup_text": 403
+  },
+  "spamcsv": {
+   "n": 5572,
+   "ham": 4825,
+   "spam": 747,
+   "dup": 403
+  },
+  "enron": {
+   "n": 5171,
+   "ham": 3672,
+   "spam": 1499,
+   "dup_text": 178,
+   "mean_len": 1048.391993811642
+  },
+  "overlap_sms_spamcsv": 4606,
+  "only_sms": 554,
+  "only_spamcsv": 552,
+  "sms_len_mean": 80.47829207032652,
+  "sms_len_ham": 71.47192873420344,
+  "sms_len_spam": 138.6760374832664,
+  "conflict_labels": 0
+ },
+ "dedup": {
+  "n": 5171,
+  "ham": 4518,
+  "spam": 653
+ },
+ "split": {
+  "train": {
+   "n": 3619,
+   "spam": 457
+  },
+  "val": {
+   "n": 776,
+   "spam": 98
+  },
+  "test": {
+   "n": 776,
+   "spam": 98
+  }
+ },
+ "tfidf_dim": 8843,
+ "tune": {
+  "NB": {
+   "grid": {
+    "0.01": 0.9368421052631579,
+    "0.03": 0.9424083769633508,
+    "0.1": 0.9424083769633508,
+    "0.3": 0.9468085106382979,
+    "1.0": 0.8670520231213873
+   },
+   "best": 0.3
+  },
+  "SVM": {
+   "grid": {
+    "0.1": 0.9171270718232044,
+    "0.3": 0.9468085106382979,
+    "1": 0.9523809523809523,
+    "3": 0.96875,
+    "10": 0.96875
+   },
+   "best": 3
+  }
+ },
+ "res": {
+  "NB": {
+   "acc": 0.9845360824742269,
+   "prec": 1.0,
+   "rec": 0.8775510204081632,
+   "f1": 0.9347826086956522,
+   "cm": [
+    [
+     678,
+     0
+    ],
+    [
+     12,
+     86
+    ]
+   ],
+   "train_s": 0.0021243329999975913,
+   "infer_ms_per_msg": 0.00043815850514380316,
+   "params": "{'alpha': 0.3, 'class_prior': None, 'fit_prior': True, 'force_alpha': True}",
+   "val": {
+    "acc": 0.9871134020618557,
+    "prec": 0.9888888888888889,
+    "rec": 0.9081632653061225,
+    "f1": 0.9468085106382979,
+    "cm": [
+     [
+      677,
+      1
+     ],
+     [
+      9,
+      89
+     ]
+    ]
+   }
+  },
+  "SVM": {
+   "acc": 0.9884020618556701,
+   "prec": 1.0,
+   "rec": 0.9081632653061225,
+   "f1": 0.9518716577540107,
+   "cm": [
+    [
+     678,
+     0
+    ],
+    [
+     9,
+     89
+    ]
+   ],
+   "train_s": 0.011207828999999947,
+   "infer_ms_per_msg": 0.000326128865970106,
+   "params": "{'C': 3, 'class_weight': None, 'dual': 'auto', 'fit_intercept': True, 'intercept_scaling': 1, 'loss': 'squared_hinge', 'max_iter': 10000, 'multi_class': 'ovr', 'penalty': 'l2', 'random_state': 42, 'tol': 0.0001, 'verbose': 0}",
+   "val": {
+    "acc": 0.9922680412371134,
+    "prec": 0.9893617021276596,
+    "rec": 0.9489795918367347,
+    "f1": 0.96875,
+    "cm": [
+     [
+      677,
+      1
+     ],
+     [
+      5,
+      93
+     ]
+    ]
+   }
+  }
+ },
+ "env": {
+  "python": "3.12.3",
+  "sklearn": "1.8.0",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "cpu_cores": 1,
+  "gpu": "không có",
+  "torch": "không cài",
+  "transformers": "không cài"
+ },
+ "majority_acc_test": 0.8737113402061856,
+ "errors": {
+  "NB": [
+   [
+    "spam",
+    "New Tones This week include: 1)McFly-All Ab.., 2) Sara Jorge-Shock.. 3) Will Smith-Switch.. To order follow instructions on next message"
+   ],
+   [
+    "spam",
+    "Would you like to see my XXX pics they are so hot they were nearly banned in the uk!"
+   ],
+   [
+    "spam",
+    "Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner"
+   ],
+   [
+    "spam",
+    "RCT' THNQ Adrian for U text. Rgds Vatian"
+   ],
+   [
+    "spam",
+    "CLAIRE here am havin borin time & am now alone U wanna cum over 2nite? Chat now 09099725823 hope 2 C U Luv CLAIRE xx Calls£1/minmoremobsEMSPOBox45PO139WA"
+   ],
+   [
+    "spam",
+    "Latest News! Police station toilet stolen, cops have nothing to go on!"
+   ],
+   [
+    "spam",
+    "Check Out Choose Your Babe Videos @ sms.shsex.netUN fgkslpoPW fgkslpo"
+   ],
+   [
+    "spam",
+    "Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL"
+   ],
+   [
+    "spam",
+    "Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs)"
+   ],
+   [
+    "spam",
+    "Hi babe its Jordan, how r u? Im home from abroad and lonely, text me back if u wanna chat xxSP visionsms.com Text stop to stopCost 150p 08712400603"
+   ],
+   [
+    "spam",
+    "Oh my god! I've found your number again! I'm so glad, text me back xafter this msgs cst std ntwk chg £1.50"
+   ],
+   [
+    "spam",
+    "Your credits have been topped up for http://www.bubbletext.com Your renewal Pin is tgxxrz"
+   ]
+  ],
+  "SVM": [
+   [
+    "spam",
+    "Would you like to see my XXX pics they are so hot they were nearly banned in the uk!"
+   ],
+   [
+    "spam",
+    "Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner"
+   ],
+   [
+    "spam",
+    "Latest News! Police station toilet stolen, cops have nothing to go on!"
+   ],
+   [
+    "spam",
+    "Check Out Choose Your Babe Videos @ sms.shsex.netUN fgkslpoPW fgkslpo"
+   ],
+   [
+    "spam",
+    "Sorry! U can not unsubscribe yet. THE MOB offer package has a min term of 54 weeks> pls resubmit request after expiry. Reply THEMOB HELP 4 more info"
+   ],
+   [
+    "spam",
+    "Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL"
+   ],
+   [
+    "spam",
+    "You will recieve your tone within the next 24hrs. For Terms and conditions please see Channel U Teletext Pg 750"
+   ],
+   [
+    "spam",
+    "Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs)"
+   ],
+   [
+    "spam",
+    "Oh my god! I've found your number again! I'm so glad, text me back xafter this msgs cst std ntwk chg £1.50"
+   ]
+  ]
+ }
+}

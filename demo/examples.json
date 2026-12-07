@@ -1,0 +1,44 @@
+[
+ {
+  "tag": "Ham",
+  "text": "See you there!",
+  "label": "ham",
+  "svm": -1.0272313108,
+  "nbp": 0.0070230892
+ },
+ {
+  "tag": "Ham",
+  "text": "Please protect yourself from e-threats. SIB never asks for sensitive information like Passwords,ATM/SMS PIN thru email. Never share your password with anybody.",
+  "label": "ham",
+  "svm": -0.1552432638,
+  "nbp": 0.0751979647
+ },
+ {
+  "tag": "Spam",
+  "text": "Please CALL 08712402779 immediately as there is an urgent message waiting for you",
+  "label": "spam",
+  "svm": 0.9567941151,
+  "nbp": 0.9930211222
+ },
+ {
+  "tag": "Spam",
+  "text": "Text PASS to 69669 to collect your polyphonic ringtones. Normal gprs charges apply only. Enjoy your tones",
+  "label": "spam",
+  "svm": 1.3017188903,
+  "nbp": 0.9881975077
+ },
+ {
+  "tag": "Spam",
+  "text": "Latest News! Police station toilet stolen, cops have nothing to go on!",
+  "label": "spam",
+  "svm": -0.7465513182,
+  "nbp": 0.0566885552
+ },
+ {
+  "tag": "Spam",
+  "text": "Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner",
+  "label": "spam",
+  "svm": -0.598848556,
+  "nbp": 0.1782052775
+ }
+]

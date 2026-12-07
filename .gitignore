@@ -1,0 +1,6 @@
+parity.json
+test_scored.json
+__pycache__/
+*.pyc
+out/
+.ipynb_checkpoints/

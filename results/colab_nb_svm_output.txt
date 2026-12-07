@@ -1,0 +1,32 @@
+Kích thước: 3619 776 776 98 (phải ra 3619 776 776 98)
+
+===== Naive Bayes | siêu tham số được chọn: 0.3 =====
+F1 kiểm định theo lưới: {0.01: 0.9368, 0.03: 0.9424, 0.1: 0.9424, 0.3: 0.9468, 1.0: 0.8671}
+Accuracy : 0.9845360824742269
+Precision: 1.0
+Recall   : 0.8775510204081632
+F1       : 0.9347826086956522
+Confusion matrix [[TN,FP],[FN,TP]]: [[678, 0], [12, 86]]
+Thời gian huấn luyện, trung vị 5 lần (s): 0.0024750770000991906
+Dự đoán mỗi tin, chỉ mô hình, theo lô (ms): 0.0004355708763201038
+Dự đoán mỗi tin gồm làm sạch + TF-IDF, theo lô (ms): 0.03593376030915013
+Dự đoán mỗi tin gồm làm sạch + TF-IDF, từng tin (200 tin đầu, ms): 0.7829114800006209
+Đỉnh RAM Python khi huấn luyện / dự đoán (MB): 0.628503 / 0.156115
+
+===== SVM tuyến tính | siêu tham số được chọn: 3 =====
+F1 kiểm định theo lưới: {0.1: 0.9171, 0.3: 0.9468, 1: 0.9524, 3: 0.9688, 10: 0.9688}
+Accuracy : 0.9884020618556701
+Precision: 1.0
+Recall   : 0.9081632653061225
+F1       : 0.9518716577540107
+Confusion matrix [[TN,FP],[FN,TP]]: [[678, 0], [9, 89]]
+Thời gian huấn luyện, trung vị 5 lần (s): 0.012823677999904248
+Dự đoán mỗi tin, chỉ mô hình, theo lô (ms): 0.00025012242280560533
+Dự đoán mỗi tin gồm làm sạch + TF-IDF, theo lô (ms): 0.034167722938282734
+Dự đoán mỗi tin gồm làm sạch + TF-IDF, từng tin (200 tin đầu, ms): 0.6852377950008304
+Đỉnh RAM Python khi huấn luyện / dự đoán (MB): 0.15191 / 0.020299
+
+===== Môi trường =====
+Thời gian học TF-IDF (s): 0.12772228399990126 | số đặc trưng: 8843
+Python 3.13.16 | scikit-learn 1.6.1 | numpy 2.4.6 | pandas 2.2.3
+CPU: Intel(R) Xeon(R) CPU @ 2.00GHz | số lõi: 2
