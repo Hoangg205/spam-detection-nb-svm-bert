@@ -24,19 +24,7 @@ figures/     hình dùng trong báo cáo
 evidence/    ảnh chụp màn hình nhật ký chạy BERT trên Colab
 ```
 
-## Cách chạy
-Naive Bayes và SVM (chạy được trên CPU):
-```bash
-pip install -r requirements.txt
-python src/nb_svm_eval.py            # dòng đầu phải in: 3619 776 776 98
-```
-BERT: mở `notebooks/BERT_Colab.ipynb` trên Google Colab, chọn GPU, tải `data/SMSSpamCollection` lên thư mục `content`, chạy lần lượt các ô. Hạt giống 43 và 44 được chạy bằng đoạn mã bổ sung (xem Phụ lục C và D của báo cáo).
 
-Demo:
-```bash
-python demo/demo.py "Please CALL 08712402779 immediately as there is an urgent message waiting for you"
-# hoặc mở demo/demo.html bằng trình duyệt (mô hình nhúng sẵn, không cần mạng)
-cd demo && python export.py && node parity.js    # tái tạo model.json và kiểm tra JS khớp scikit-learn
 ```
 
 ## Kết quả trên tập kiểm tra (776 tin, 98 tin Spam)
@@ -60,8 +48,3 @@ Chênh lệch giữa các mô hình chỉ ở mức vài tin nhắn trên một 
 `data/SMSSpamCollection` là bộ SMS Spam Collection v.1 do Tiago A. Almeida và José María Gómez Hidalgo thu thập; bản quyền thuộc các tác giả, cung cấp miễn phí kèm điều khoản trong `data/readme_SMSSpamCollection.txt`. Theo yêu cầu của tệp đó, khi sử dụng xin trích dẫn:
 Almeida, T.A., Gómez Hidalgo, J.M., Yamakami, A. *Contributions to the study of SMS Spam Filtering: New Collection and Results.* Proceedings of the 2011 ACM Symposium on Document Engineering (ACM DocEng'11), Mountain View, CA, USA, 2011.
 
-## Giấy phép
-Chưa chọn giấy phép cho mã nguồn. Hãy thêm tệp `LICENSE` phù hợp trước khi công khai repo (ví dụ MIT). Dữ liệu giữ theo điều khoản gốc nêu trên.
-#� �s�p�a�m�-�d�e�t�e�c�t�i�o�n�-�n�b�-�s�v�m�-�b�e�r�t�
-�
-�
